@@ -1,11 +1,9 @@
 Virtual IHC comparison
 
-The H&E input is a cropped, resampled and stain-normalized field from
-10x Genomics, Xenium v1 Human Breast FFPE with Biomarkers & Housekeeping
-Genes Custom Panel (2025), analyzed with Xenium Onboard Analysis 4.0.0.
-https://www.10xgenomics.com/datasets/xenium-ffpe-human-breast-biomarkers
-Creative Commons Attribution 4.0 International (CC BY 4.0)
-https://creativecommons.org/licenses/by/4.0/
+H&E input from Fangda Li, Zhiqiang Hu, Wen Chen and Avinash Kak (2023).
+Adaptive Supervised PatchNCE Loss for Learning H&E-to-IHC Stain Translation
+with Inconsistent Groundtruth Image Pairs.
+https://arxiv.org/abs/2303.06193
 
 The virtual IHC image is a model prediction for the same field.
 Both images were reduced to 512 × 512 pixels for display.

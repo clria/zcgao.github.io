@@ -66,13 +66,13 @@
     #virtual-staining {
       display: grid;
       grid-template-columns: 43% 1fr;
-      grid-template-areas: "preview title" "preview description" "preview credit";
+      grid-template-areas: "preview title" "preview description";
+      grid-template-rows: auto 1fr;
       column-gap: 1.75rem;
       align-items: start;
     }
     #virtual-staining h3 { grid-area: title }
     .description { grid-area: description }
-    .credit { grid-area: credit; font-size: .825rem; color: #606972; line-height: 1.55 }
     button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer }
     .preview { grid-area: preview; cursor: zoom-in }
     .pair {
@@ -101,8 +101,7 @@
     dialog .pair { font-size: 1rem }
     @media (max-width: 47rem) {
       #virtual-staining {
-        grid-template-columns: 1fr;
-        grid-template-areas: "title" "preview" "description" "credit";
+        grid-template: "title" "preview" "description" / 1fr;
       }
       .preview { width: min(100%, 28rem); justify-self: center; margin-block: 1rem .3rem }
     }
@@ -135,8 +134,8 @@
                 aria-label="Enlarge the comparison of the H&amp;E input and generated IHC">
           <span class="pair">
             <span>
-              <img src="images/he-input.jpg" width="512" height="512"
-                   alt="H&amp;E image of breast tissue with a rounded cluster of purple cells">
+              <img src="images/he-input.jpg?v=aff19966" width="512" height="512"
+                   alt="H&amp;E image showing clusters of purple cells separated by pink connective tissue">
               H&amp;E input
             </span>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -144,8 +143,8 @@
               <path d="M3 12h18m-7-7 7 7-7 7"/>
             </svg>
             <span>
-              <img src="images/virtual-ihc.jpg" width="512" height="512"
-                   alt="Model-generated IHC image showing brown staining around cells in the same cluster">
+              <img src="images/virtual-ihc.jpg?v=09b5b643" width="512" height="512"
+                   alt="Generated IHC image with brown staining outlining cells in the same clusters">
               Generated IHC
             </span>
           </span>
@@ -153,9 +152,6 @@
         <p class="description">My model generates virtual immunohistochemistry (IHC) slides
           from routine H&amp;E images of breast tissue. It learns from paired H&amp;E and IHC
           images, with additional supervision from spatial transcriptomics.</p>
-        <p class="credit">Stain-normalized H&amp;E crop from
-          <a href="https://www.10xgenomics.com/datasets/xenium-ffpe-human-breast-biomarkers">10x Genomics</a>
-          (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
       </article>
     </section>
 
